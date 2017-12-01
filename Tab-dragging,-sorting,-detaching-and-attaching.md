@@ -82,25 +82,25 @@ A tab should be able to:
 		* Linux: Yes
 	* Does the window continue to track mouse?
 		* Mac: Yes
-		* Windows: No
+		* Windows: Yes
 		* Linux: Yes
 	* Can you move the mouse faster than the window, and not 'lose' the window?
 		* Mac: Yes
-		* Windows: -
+		* Windows: Yes
 		* Linux: No - when outside original window (requires event forwarding)
 	* Can the window be dragged back to the source?
 		* Mac: Yes
 		* Windows: Yes
 		* Linux: Yes
 	* Can the tab continue to track order changes back at the source?
-		* Mac:<span style="mso-spacerun:yes">  Yes</span>
+		* Mac: Yes
 		* Windows: Yes
 		* Linux: Yes
 	* Can the window be dragged to another window?
 		* Mac: Yes
-		* Window: No
-		* Linux: No - can't drag outside bounds of original window
+		* Window: Yes
+		* Linux: No - can't yet drag outside bounds of original window, solution pending
 	* Can the tab continue to track order changes in the other window?
 		* Mac: Yes
-		* Windows: -
+		* Windows: Yes
 		* Linux: - 
