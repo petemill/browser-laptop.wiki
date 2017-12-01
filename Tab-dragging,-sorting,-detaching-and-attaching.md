@@ -105,6 +105,10 @@ A tab should be able to:
 		* Windows: Yes
 		* Linux: - 
 
+### Additional tests
+- Windows at 125% / 150% dpi
+- Actual Windows and Linux with and without 3d hardware accelleration
+
 ## Implementation detail
 
 If it's working, it looks like this:
