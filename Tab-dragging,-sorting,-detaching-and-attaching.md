@@ -104,3 +104,7 @@ A tab should be able to:
 		* Mac: Yes
 		* Windows: Yes
 		* Linux: - 
+
+## Implementation detail
+
+If it's working, it looks like this:
