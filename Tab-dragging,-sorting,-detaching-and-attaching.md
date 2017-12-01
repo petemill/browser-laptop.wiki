@@ -24,3 +24,83 @@ A tab should be able to:
 - Dragging a window with a single-tab moves the window
 - Dragging the tab of a single-tab window to a tab in another window attaches the tab to that window immediately, without releasing mouse, and to the tab position where the mouse is
 - Tabs change page when dragging past the beginning or end of the tab strip, with a pause and visual feedback that the tab page will change (and has changed, after the pause)
+
+## Testing the implementation
+
+
+### Single Tab moves window
+
+* Start with window with 1 tab
+* Drag tab
+* Tests
+	* Does window track tab?
+		* Mac: Yes
+		* Windows: Yes
+		* Linux: Yes
+	* Can you move the mouse faster than the window, and not 'lose' the window?
+		* Mac: Yes
+		* Windows: Yes
+		* Linux: No - when outside original window *(requires event forwarding from browser process)*
+	* Can you move to a multi-tab window?
+		* Mac: Yes
+		* Windows: Yes
+		* Linux: Yes
+	* *Can you let go in a multi-tab window and the drag stops?*
+		* *Mac: Yes*
+		* *Windows: Yes*
+		* *Linux: Yes*
+
+ 
+
+### Tab sort
+
+#### Single tab page
+* Start in a window with less than a full page of tabs
+* Drag a tab to sort
+	* Does the tab change index with no visual issues
+		* Mac: Yes
+		* Windows: Yes
+		* Linux: Yes
+
+#### Multiple tab pages
+* Start in a window with 3 pages of tabs
+* Drag a tab from the middle to the 'next page' button
+  * Does the page change after 1 second?
+      * Yes
+  * Does the tab position end up underneath the mouse cursor
+      * Yes
+  * Does the _space_ created by the tab also end up in the last position in the next page (under the mouse cursor)?
+    * Yes
+
+### Tab detach
+
+* Start in a window with less than a full page of tabs
+* Drag a tab out to detach
+	* Does the tab detach?
+		* Mac: Yes
+		* Windows: Yes
+		* Linux: Yes
+	* Does the window continue to track mouse?
+		* Mac: Yes
+		* Windows: No
+		* Linux: Yes
+	* Can you move the mouse faster than the window, and not 'lose' the window?
+		* Mac: Yes
+		* Windows: -
+		* Linux: No - when outside original window (requires event forwarding)
+	* Can the window be dragged back to the source?
+		* Mac: Yes
+		* Windows: Yes
+		* Linux: Yes
+	* Can the tab continue to track order changes back at the source?
+		* Mac:<span style="mso-spacerun:yes">  Yes</span>
+		* Windows: Yes
+		* Linux: Yes
+	* Can the window be dragged to another window?
+		* Mac: Yes
+		* Window: No
+		* Linux: No - can't drag outside bounds of original window
+	* Can the tab continue to track order changes in the other window?
+		* Mac: Yes
+		* Windows: -
+		* Linux: - 
