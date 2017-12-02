@@ -1,7 +1,6 @@
 __Note: this is based on a [work-in-progress branch](https://github.com/brave/browser-laptop/pull/11720) that is not yet merged to master / nightly.__
 
-####
-Preview Builds
+#### Preview Builds
 2017-12-01: https://www.dropbox.com/s/06mf0wvo0kkhg8o/Brave-preview-tab-dragging-20171201.app.zip?dl=1
 
 ## Goals
