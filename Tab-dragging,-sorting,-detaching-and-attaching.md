@@ -110,14 +110,15 @@ A tab should be able to:
 - Actual Windows and Linux with and without 3d hardware accelleration
 
 ## Known issues
-- Linux mouse not capturing outside window
+- Linux: mouse not capturing outside window
   - Will be resolved with listening to mouse movement in browser process
 - UI movement jank when sorting tabs within a window
   - Will be resolved with other incoming performance updates
 - Delay when attaching or detaching
   - Will be resolved with incoming single-webview performance update
 - Tabs change width by a couple of pixels between being dragged and finishing dragging
-
+- macOS: dragging a single-tab window over another covered window does not activate that window
+  - Resolved by listening to mouseenter and firing action
 
 ## Implementation detail
 
