@@ -127,3 +127,15 @@ If it's working, it looks like this:
 #### Tab sorting within a single tab-page
 ![sort-single-page](https://user-images.githubusercontent.com/741836/33510218-7a899a92-d6be-11e7-91ed-592d510c851e.gif)
 
+#### Tab sorting between tab-pages
+![sort-between-pages](https://user-images.githubusercontent.com/741836/33510462-1d99bf80-d6c1-11e7-8378-9b0ecf4ee892.gif)
+
+#### Detach a tab to its own window
+![detach-simple](https://user-images.githubusercontent.com/741836/33510473-4254d2c4-d6c1-11e7-8bd6-9cf6ab3b27f6.gif)
+
+#### Attach a single-tab window to another window
+![attach-single-page](https://user-images.githubusercontent.com/741836/33510470-36e0cef2-d6c1-11e7-8f23-c3e666a52b9d.gif)
+
+#### Attach and detach and attach!
+![attach-and-detach-and-attach](https://user-images.githubusercontent.com/741836/33510479-50c45ae6-d6c1-11e7-9356-f16a99ed2c30.gif)
+
