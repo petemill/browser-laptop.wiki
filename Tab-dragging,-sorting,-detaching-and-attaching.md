@@ -124,5 +124,6 @@ A tab should be able to:
 
 If it's working, it looks like this:
 
-*Sorting on a single tab-page*
+#### Tab sorting within a single tab-page
+![sort-single-page](https://user-images.githubusercontent.com/741836/33510218-7a899a92-d6be-11e7-91ed-592d510c851e.gif)
 
