@@ -124,3 +124,5 @@ A tab should be able to:
 
 If it's working, it looks like this:
 
+*Sorting on a single tab-page*
+
